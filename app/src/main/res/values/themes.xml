@@ -1,0 +1,4 @@
+<resources>
+    <!-- DayNight = téma se samo přepíná podle světlého/tmavého režimu systému -->
+    <style name="Theme.WordGuess" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>

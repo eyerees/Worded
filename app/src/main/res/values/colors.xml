@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Světlý režim. Pro noční režim je druhá verze ve values-night -->
+    <color name="screen_background">#F2F2F5</color>
+    <color name="text_primary">#1B1B1F</color>
+    <color name="text_secondary">#5F5F66</color>
+
+    <!-- Barvy políček -->
+    <color name="tile_empty">#DCDCE1</color>
+    <color name="tile_absent">#787C7E</color>
+    <color name="tile_present">#C9B458</color>
+    <color name="tile_correct">#6AAA64</color>
+    <color name="tile_text">#FFFFFF</color>
+</resources>

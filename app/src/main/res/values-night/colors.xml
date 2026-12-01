@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Noční režim: Android tyhle hodnoty použije automaticky -->
+    <color name="screen_background">#121214</color>
+    <color name="text_primary">#E6E6EA</color>
+    <color name="text_secondary">#A0A0A8</color>
+
+    <color name="tile_empty">#2A2A2E</color>
+    <color name="tile_absent">#505055</color>
+    <color name="tile_present">#B59F3B</color>
+    <color name="tile_correct">#538D4E</color>
+    <color name="tile_text">#FFFFFF</color>
+</resources>

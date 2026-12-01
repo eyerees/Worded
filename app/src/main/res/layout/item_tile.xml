@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Jedno políčko mřížky (písmeno na barevném pozadí) -->
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardTile"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:layout_margin="3dp"
+    app:cardCornerRadius="6dp"
+    app:cardElevation="0dp">
+
+    <TextView
+        android:id="@+id/textLetter"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+</com.google.android.material.card.MaterialCardView>
