@@ -53,6 +53,15 @@ Legenda: `[x]` hotovo (napsáno v kódu), `[ ]` zbývá udělat. To, co je ově�
 - [ ] Uložení rozehrané hry (přežije i ukončení aplikace)
 - [ ] Nastavení (např. délka slova)
 
+#### Herní režimy
+
+- [x] Classic: náhodné pětipísmenné slovo (hotovo, aktuální hra)
+- [ ] Endless: hra bez konce, po každé hře hned další slovo, počítá se série výher
+- [ ] Daily: slovo dne vybrané podle data, pro všechny stejné
+- [ ] Výběr režimu na úvodní obrazovce
+- [ ] Režim hry uložený v databázi (statistiky podle režimu)
+- [ ] Daily: jen jedna hra denně (zobrazit, že dnešní už je odehraná)
+
 #### Statistiky
 
 - [ ] Obrazovka se statistikami (odehráno, procento výher, průměr pokusů)
@@ -67,18 +76,12 @@ Legenda: `[x]` hotovo (napsáno v kódu), `[ ]` zbývá udělat. To, co je ově�
 
 ### Testování a ověření
 
-- [ ] Projekt se sestaví (Gradle sync + build)
-- [ ] Aplikace běží na emulátoru nebo telefonu
+- [x] Projekt se sestaví (Gradle sync + build)
+- [x] Aplikace běží na emulátoru nebo telefonu
 - [ ] Hra se dá dohrát a výsledek se uloží do databáze
 - [ ] Otočení displeje nezmění rozehranou hru
 - [ ] Tmavý režim vypadá dobře
 - [ ] Unit testy vyhodnocení tipu (opakovaná písmena)
-
-### Dokumentace a obhajoba
-
-- [ ] Popis architektury MVVM (schéma)
-- [ ] Rozdělení práce v týmu (kdo dělal co)
-- [ ] Příprava na prezentaci
 
 ## Spuštění
 
