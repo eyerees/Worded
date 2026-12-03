@@ -24,6 +24,8 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         GameDatabase.getInstance(application).gameDao()
     )
     private val words = WordList.load(application)
+    // Povolené tipy: velký slovník + všechna možná tajná slova
+    private val validWords = WordList.loadValid(application) + words
 
     private var secret = words.random()
     private val guesses = mutableListOf<String>()
@@ -44,7 +46,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     // Vrátí true, pokud byl tip přijat
     fun submitGuess(input: String): Boolean {
         val guess = input.trim().lowercase()
-        val valid = guess.length == WORD_LENGTH && guess.all { it in 'a'..'z' }
+        val valid = guess.length == WORD_LENGTH && guess in validWords
         if (_status.value != GameStatus.PLAYING || !valid) return false
 
         guesses.add(guess)

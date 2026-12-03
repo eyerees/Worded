@@ -30,6 +30,12 @@ Legenda: `[x]` hotovo (napsáno v kódu), `[ ]` zbývá udělat. To, co je ově�
 - [ ] Git: pravidelné commity, aktivní účast všech členů týmu
 - [ ] Prezentace rozpracované aplikace v zápočtovém týdnu
 
+### Priority funkcí
+
+- **Nutné:** hádání pětipísmenných slov (hotovo), šest pokusů (hotovo), barvy písmen (hotovo), náhodné slovo (hotovo), kontrola slova ve slovníku (hotovo)
+- **Doporučené:** statistiky, denní výzva, historie her
+- **Volitelné:** výběr obtížnosti, žebříček
+
 ### Praktická část (aplikace)
 
 #### Základ
@@ -48,10 +54,11 @@ Legenda: `[x]` hotovo (napsáno v kódu), `[ ]` zbývá udělat. To, co je ově�
 
 - [ ] Vlastní klávesnice na obrazovce (barevně podle použitých písmen)
 - [ ] Zadávání písmen přímo do aktuálního řádku mřížky
-- [ ] Kontrola, že tip je existující anglické slovo (druhý, větší slovník)
+- [x] Kontrola, že tip je existující anglické slovo (druhý, větší slovník `valid_words.json`)
 - [ ] Animace odhalení písmen
 - [ ] Uložení rozehrané hry (přežije i ukončení aplikace)
 - [ ] Nastavení (např. délka slova)
+- [ ] Výběr obtížnosti (např. počet pokusů nebo druh slov)
 
 #### Herní režimy
 
@@ -68,6 +75,7 @@ Legenda: `[x]` hotovo (napsáno v kódu), `[ ]` zbývá udělat. To, co je ově�
 - [ ] Rozložení výher podle počtu pokusů
 - [ ] Série výher za sebou
 - [ ] Seznam odehraných her (RecyclerView z databáze)
+- [ ] Žebříček nejlepších výsledků (lokálně z databáze)
 
 #### Vzhled
 
@@ -107,4 +115,5 @@ Databáze `games.db` se vytvoří automaticky při prvním spuštění.
 | `res/layout/activity_main.xml` | Layout hlavní obrazovky |
 | `res/layout/item_tile.xml` | Jedno políčko mřížky |
 | `res/values/colors.xml`, `res/values-night/colors.xml` | Barvy pro světlý a tmavý režim |
-| `assets/words.json` | Seznam slov |
+| `assets/words.json` | Seznam slov, ze kterých se vybírá tajné slovo |
+| `assets/valid_words.json` | Větší slovník (asi 3600 slov), podle kterého se kontrolují tipy |

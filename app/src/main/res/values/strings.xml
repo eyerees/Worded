@@ -3,7 +3,7 @@
     <string name="guess_hint">Tip (5 písmen)</string>
     <string name="guess">Hádej</string>
     <string name="new_game">Nová hra</string>
-    <string name="invalid_guess">Zadej slovo o 5 písmenech (a–z)</string>
+    <string name="invalid_guess">Zadej existující anglické slovo o 5 písmenech</string>
     <string name="status_playing">Uhodni anglické slovo na 6 pokusů</string>
     <string name="status_won">Uhodnuto!</string>
     <string name="status_lost">Prohra. Slovo bylo: %1$s</string>
