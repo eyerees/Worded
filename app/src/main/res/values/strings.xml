@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Word Guess</string>
+    <string name="app_name">Worded</string>
     <string name="guess_hint">Tip (5 písmen)</string>
     <string name="guess">Hádej</string>
     <string name="new_game">Nová hra</string>
@@ -7,4 +7,15 @@
     <string name="status_playing">Uhodni anglické slovo na 6 pokusů</string>
     <string name="status_won">Uhodnuto!</string>
     <string name="status_lost">Prohra. Slovo bylo: %1$s</string>
+    <string name="stats">Statistiky</string>
+    <string name="stats_title">Statistiky</string>
+    <string name="stats_played">Odehráno her: %1$d</string>
+    <string name="stats_wins">Výher: %1$d (%2$d %%)</string>
+    <string name="stats_average">Průměr pokusů při výhře: %1$.1f</string>
+    <string name="stats_average_none">Průměr pokusů při výhře: –</string>
+    <string name="history_title">Historie her</string>
+    <string name="history_empty">Zatím jsi neodehrála žádnou hru.</string>
+    <string name="result_won">Výhra (%1$d. pokus)</string>
+    <string name="result_lost">Prohra</string>
+    <string name="back">Zpět</string>
 </resources>

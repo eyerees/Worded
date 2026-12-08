@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "cz.upce.wordguess"
+    namespace = "cz.upce.worded"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "cz.upce.wordguess"
+        applicationId = "cz.upce.worded"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

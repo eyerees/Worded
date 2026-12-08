@@ -65,5 +65,13 @@
             android:layout_marginTop="8dp"
             android:text="@string/new_game" />
 
+        <Button
+            android:id="@+id/buttonStats"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="320dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/stats" />
+
     </LinearLayout>
 </ScrollView>

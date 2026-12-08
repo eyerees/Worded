@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "WordGuess"
+rootProject.name = "Worded"
 include(":app")
