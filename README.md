@@ -23,10 +23,8 @@ Semestrální projekt, předmět o vývoji mobilních aplikací (Kotlin), Univer
 - [x] Ukládání dat do databáze (Room – výsledky her) a načítání slov z JSON souboru
 - [x] Stav hry přežije otočení displeje (ViewModel)
 - [x] Barvy pro světlý i tmavý režim
-- [ ] Vlastní layout pro otočení na šířku (hotovo u statistik, hlavní obrazovka zatím jen ScrollView)
+- [x] Vlastní layout pro otočení na šířku (statistiky i hlavní obrazovka: mřížka vlevo, ovládání vpravo)
 - [ ] Noční režim vyzkoušet a doladit
-- [ ] Git: pravidelné commity, aktivní účast všech členů týmu
-- [ ] Prezentace rozpracované aplikace v zápočtovém týdnu
 
 ## Spuštění
 
@@ -52,5 +50,6 @@ Databáze `games.db` se vytvoří automaticky při prvním spuštění.
 | `ui/StatsViewModel.kt` | Načtení her z databáze a výpočet statistik |
 | `ui/HistoryAdapter.kt` | Adapter seznamu odehraných her (RecyclerView) |
 | `ui/StatsActivity.kt` | Obrazovka se statistikami a historií |
+| `res/layout-land/` | Layouty pro otočení na šířku (hlavní obrazovka, políčko mřížky, statistiky) |
 | `assets/words.json` | Seznam slov, ze kterých se vybírá tajné slovo |
 | `assets/valid_words.json` | Větší slovník, podle kterého se kontrolují tipy |
