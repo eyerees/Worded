@@ -22,11 +22,9 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // Mřížka má 5 sloupců (5 písmen ve slově)
         binding.recyclerBoard.layoutManager = GridLayoutManager(this, WORD_LENGTH)
         binding.recyclerBoard.adapter = adapter
 
-        // Když se změní data ve ViewModelu, překreslíme obrazovku
         viewModel.board.observe(this) { tiles -> adapter.setTiles(tiles) }
         viewModel.status.observe(this) { status -> showStatus(status) }
 

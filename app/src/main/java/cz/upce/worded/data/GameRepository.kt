@@ -2,7 +2,6 @@ package cz.upce.worded.data
 
 import kotlinx.coroutines.flow.Flow
 
-// Repository = prostředník mezi ViewModelem a databází
 class GameRepository(private val dao: GameDao) {
 
     val games: Flow<List<Game>> = dao.getAll()

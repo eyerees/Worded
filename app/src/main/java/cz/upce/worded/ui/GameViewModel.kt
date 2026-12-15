@@ -17,14 +17,12 @@ import cz.upce.worded.logic.WORD_LENGTH
 import cz.upce.worded.logic.evaluate
 import kotlinx.coroutines.launch
 
-// ViewModel drží rozehranou hru. Přežije otočení displeje, takže se hra nezačne znovu.
 class GameViewModel(application: Application) : AndroidViewModel(application) {
 
     private val repository = GameRepository(
         GameDatabase.getInstance(application).gameDao()
     )
     private val words = WordList.load(application)
-    // Povolené tipy: velký slovník + všechna možná tajná slova
     private val validWords = WordList.loadValid(application) + words
 
     private var secret = words.random()
@@ -36,14 +34,12 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     private val _status = MutableLiveData(GameStatus.PLAYING)
     val status: LiveData<GameStatus> = _status
 
-    // Tajné slovo (zobrazíme ho při prohře)
     val answer: String get() = secret
 
     init {
         updateBoard()
     }
 
-    // Vrátí true, pokud byl tip přijat
     fun submitGuess(input: String): Boolean {
         val guess = input.trim().lowercase()
         val valid = guess.length == WORD_LENGTH && guess in validWords
@@ -69,7 +65,6 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
 
     private fun finishGame(result: GameStatus) {
         _status.value = result
-        // Výsledek uložíme do databáze
         viewModelScope.launch {
             repository.insert(
                 Game(
@@ -82,7 +77,6 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    // Sestaví mřížku 6 x 5: odehrané řádky s barvami, zbytek prázdný
     private fun updateBoard() {
         val tiles = mutableListOf<Tile>()
         for (row in 0 until MAX_ATTEMPTS) {

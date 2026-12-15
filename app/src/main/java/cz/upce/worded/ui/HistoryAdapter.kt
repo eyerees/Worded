@@ -11,7 +11,6 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
-// Adapter převádí seznam odehraných her na seznam v RecyclerView
 class HistoryAdapter : RecyclerView.Adapter<HistoryAdapter.GameViewHolder>() {
 
     private var games: List<Game> = emptyList()
@@ -38,7 +37,6 @@ class HistoryAdapter : RecyclerView.Adapter<HistoryAdapter.GameViewHolder>() {
         holder.binding.textWord.text = game.word.uppercase()
         holder.binding.textDate.text = dateFormat.format(Date(game.playedAt))
 
-        // Výhra = zelená, prohra = šedá
         if (game.won) {
             holder.binding.textResult.text = context.getString(R.string.result_won, game.attempts)
             holder.binding.textResult.setTextColor(ContextCompat.getColor(context, R.color.tile_correct))

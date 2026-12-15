@@ -9,17 +9,15 @@ import cz.upce.worded.databinding.ItemTileBinding
 import cz.upce.worded.logic.LetterState
 import cz.upce.worded.logic.Tile
 
-// Adapter převádí seznam políček na mřížku v RecyclerView
 class GameAdapter : RecyclerView.Adapter<GameAdapter.TileViewHolder>() {
 
     private var tiles: List<Tile> = emptyList()
 
     fun setTiles(newTiles: List<Tile>) {
         tiles = newTiles
-        notifyDataSetChanged() // mřížka má jen 30 políček, takže stačí překreslit vše
+        notifyDataSetChanged()
     }
 
-    // ViewHolder drží odkazy na prvky jednoho políčka
     class TileViewHolder(val binding: ItemTileBinding) : RecyclerView.ViewHolder(binding.root)
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): TileViewHolder {

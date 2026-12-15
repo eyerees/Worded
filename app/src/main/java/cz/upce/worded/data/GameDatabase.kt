@@ -11,7 +11,6 @@ abstract class GameDatabase : RoomDatabase() {
     abstract fun gameDao(): GameDao
 
     companion object {
-        // Databáze se vytvoří jen jednou pro celou aplikaci
         @Volatile
         private var instance: GameDatabase? = null
 

@@ -9,12 +9,11 @@ import cz.upce.worded.data.Game
 import cz.upce.worded.data.GameDatabase
 import cz.upce.worded.data.GameRepository
 
-// Souhrnné statistiky vypočítané ze všech odehraných her
 data class Stats(
-    val played: Int,           // kolik her bylo odehráno
-    val wins: Int,             // kolik z nich skončilo výhrou
-    val winPercent: Int,       // procento výher
-    val averageAttempts: Double? // průměr pokusů u vyhraných her (null = žádná výhra)
+    val played: Int,
+    val wins: Int,
+    val winPercent: Int,
+    val averageAttempts: Double?
 )
 
 class StatsViewModel(application: Application) : AndroidViewModel(application) {
@@ -23,10 +22,8 @@ class StatsViewModel(application: Application) : AndroidViewModel(application) {
         GameDatabase.getInstance(application).gameDao()
     )
 
-    // Všechny hry z databáze, nejnovější první (Flow převedený na LiveData)
     val games: LiveData<List<Game>> = repository.games.asLiveData()
 
-    // Statistiky se přepočítají vždy, když se změní seznam her
     val stats: LiveData<Stats> = games.map { list ->
         val wonGames = list.filter { it.won }
         Stats(
