@@ -9,4 +9,6 @@
     <color name="tile_present">#C9B458</color>
     <color name="tile_correct">#6AAA64</color>
     <color name="tile_text">#FFFFFF</color>
+
+    <color name="ic_launcher_background">#538D4E</color>
 </resources>

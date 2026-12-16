@@ -18,4 +18,6 @@
     <string name="result_won">Výhra (%1$d. pokus)</string>
     <string name="result_lost">Prohra</string>
     <string name="back">Zpět</string>
+    <string name="theme_dark">Tmavý režim</string>
+    <string name="theme_light">Světlý režim</string>
 </resources>

@@ -18,6 +18,7 @@ class StatsActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityStatsBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.root.addSystemBarsPadding()
 
         binding.recyclerGames.layoutManager = LinearLayoutManager(this)
         binding.recyclerGames.adapter = adapter

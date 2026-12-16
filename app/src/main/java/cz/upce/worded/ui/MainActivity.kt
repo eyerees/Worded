@@ -2,6 +2,7 @@ package cz.upce.worded.ui
 
 import android.content.Intent
 import android.os.Bundle
+import android.view.inputmethod.EditorInfo
 import android.widget.Toast
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
@@ -21,6 +22,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.root.addSystemBarsPadding()
 
         binding.recyclerBoard.layoutManager = GridLayoutManager(this, WORD_LENGTH)
         binding.recyclerBoard.adapter = adapter
@@ -29,6 +31,15 @@ class MainActivity : AppCompatActivity() {
         viewModel.status.observe(this) { status -> showStatus(status) }
 
         binding.buttonGuess.setOnClickListener { onGuessClicked() }
+        // Enter (Hotovo) na klávesnici odešle tip stejně jako tlačítko
+        binding.editGuess.setOnEditorActionListener { _, actionId, _ ->
+            if (actionId == EditorInfo.IME_ACTION_DONE) {
+                onGuessClicked()
+                true
+            } else {
+                false
+            }
+        }
         binding.buttonNewGame.setOnClickListener {
             viewModel.newGame()
             binding.editGuess.text.clear()
@@ -36,6 +47,12 @@ class MainActivity : AppCompatActivity() {
         binding.buttonStats.setOnClickListener {
             startActivity(Intent(this, StatsActivity::class.java))
         }
+
+        // Tlačítko nabízí vždy ten opačný režim, než jaký je zrovna zapnutý
+        binding.buttonTheme.setText(
+            if (NightMode.isNight(this)) R.string.theme_light else R.string.theme_dark
+        )
+        binding.buttonTheme.setOnClickListener { NightMode.toggle(this) }
     }
 
     private fun onGuessClicked() {

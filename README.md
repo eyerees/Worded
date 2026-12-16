@@ -24,7 +24,10 @@ Semestrální projekt, předmět o vývoji mobilních aplikací (Kotlin), Univer
 - [x] Stav hry přežije otočení displeje (ViewModel)
 - [x] Barvy pro světlý i tmavý režim
 - [x] Vlastní layout pro otočení na šířku (statistiky i hlavní obrazovka: mřížka vlevo, ovládání vpravo)
-- [ ] Noční režim vyzkoušet a doladit
+- [x] Obsah se nekryje se stavovým řádkem, navigační lištou a klávesnicí (`Insets.kt`)
+- [x] Unit testy vyhodnocení tipu (`GameLogicTest`)
+- [x] Tlačítko pro přepnutí světlého a tmavého režimu (volba se uloží, rozehraná hra zůstane)
+- [ ] Světlý i tmavý režim vyzkoušet na emulátoru
 
 ## Spuštění
 
@@ -50,6 +53,10 @@ Databáze `games.db` se vytvoří automaticky při prvním spuštění.
 | `ui/StatsViewModel.kt` | Načtení her z databáze a výpočet statistik |
 | `ui/HistoryAdapter.kt` | Adapter seznamu odehraných her (RecyclerView) |
 | `ui/StatsActivity.kt` | Obrazovka se statistikami a historií |
+| `WordedApp.kt` | Při startu aplikace nastaví uložený světlý/tmavý režim |
+| `ui/NightMode.kt` | Přepínání světlého a tmavého režimu, uložení volby (SharedPreferences) |
+| `ui/Insets.kt` | Odsazení obsahu od systémových lišt a klávesnice |
 | `res/layout-land/` | Layouty pro otočení na šířku (hlavní obrazovka, políčko mřížky, statistiky) |
 | `assets/words.json` | Seznam slov, ze kterých se vybírá tajné slovo |
 | `assets/valid_words.json` | Větší slovník, podle kterého se kontrolují tipy |
+| `src/test/.../GameLogicTest.kt` | Testy funkce `evaluate` (spuštění: `./gradlew test`) |
