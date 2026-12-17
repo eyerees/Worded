@@ -27,7 +27,7 @@ Semestrální projekt, předmět o vývoji mobilních aplikací (Kotlin), Univer
 - [x] Obsah se nekryje se stavovým řádkem, navigační lištou a klávesnicí (`Insets.kt`)
 - [x] Unit testy vyhodnocení tipu (`GameLogicTest`)
 - [x] Tlačítko pro přepnutí světlého a tmavého režimu (volba se uloží, rozehraná hra zůstane)
-- [ ] Světlý i tmavý režim vyzkoušet na emulátoru
+- [x] Světlý i tmavý režim vyzkoušen na emulátoru
 
 ## Spuštění
 
